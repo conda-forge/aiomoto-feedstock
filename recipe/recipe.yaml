@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.5.9"
+  version: "0.5.11"
 
 package:
   name: aiomoto
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/aiomoto/aiomoto-${{ version }}.tar.gz
-  sha256: 7aa8953e15185b87c3af3c415ac65b326708c453d656dfb3860a5c26b27687b3
+  sha256: 74a1ca3a333d4b54691f2a4f2919bd7a9d0b6d28bd26c5346e0baaf3fc929753
 
 build:
   number: 0
