@@ -1,7 +1,6 @@
 schema_version: 1
 
 context:
-  python_min: "3.11"
   version: "0.5.9"
 
 package:
@@ -34,7 +33,9 @@ tests:
       imports:
         - aiomoto
       pip_check: true
-      python_version: ${{ python_min }}.*
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
 
 about:
   summary: Moto-style AWS service mocks for aiobotocore/aioboto3
